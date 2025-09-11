@@ -9,7 +9,7 @@ import org.mapstruct.factory.Mappers;
 public interface ChatMessageMapper {
     ChatMessageMapper INSTANCE = Mappers.getMapper(ChatMessageMapper.class);
 
-    ChatMessageEntity entityChatMessageToDto(ChatMessageDto chatMessageDto);
-    ChatMessageDto dtoToChatMessageDto(ChatMessageEntity chatMessageEntity);
+    ChatMessageDto toDto(ChatMessageEntity chatMessageEntity);
+    ChatMessageEntity toEntity(ChatMessageDto chatMessageDto);
 
 }

@@ -1,5 +1,6 @@
 package com.example.springchatapp.services;
 
+import com.example.springchatapp.dtos.ChatMessageDto;
 import com.example.springchatapp.dtos.ChatRoomDto;
 import com.example.springchatapp.entities.ChatMessageEntity;
 import com.example.springchatapp.mappers.ChatMessageMapper;
@@ -21,12 +22,14 @@ public class ChatMessageService {
     private final ChatRoomService chatRoomService;
     private final ChatRoomMapper chatRoomMapper;
 
-    public ChatMessageEntity saveChatMessage(ChatMessageEntity chatMessageEntity) {
+    public ChatMessageEntity saveChatMessage(ChatMessageDto chatMessageDto) {
         var chatRoomOptional = chatRoomService.getChatRoomId(
-                chatMessageEntity.getSenderId(),
-                chatMessageEntity.getRecipientId(),
+                chatMessageDto.getSenderId(),
+                chatMessageDto.getRecipientId(),
                 true
         );
+
+        ChatMessageEntity chatMessageEntity = chatMessageMapper.toEntity(chatMessageDto);
 
         chatRoomOptional.ifPresent(chatRoomDto -> {
             var chatId = chatRoomDto.getRoomId();
