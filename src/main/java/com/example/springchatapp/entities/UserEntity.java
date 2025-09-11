@@ -1,4 +1,4 @@
-package org.example.springchatapp.entities;
+package com.example.springchatapp.entities;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.Id;

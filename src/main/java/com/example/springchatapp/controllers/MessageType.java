@@ -1,4 +1,4 @@
-package org.example.springchatapp.controllers;
+package com.example.springchatapp.controllers;
 
 public enum MessageType {
     CHAT,

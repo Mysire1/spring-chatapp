@@ -1,15 +1,14 @@
-package org.example.springchatapp.services;
+package com.example.springchatapp.services;
 
 import lombok.RequiredArgsConstructor;
-import org.example.springchatapp.dtos.UserDto;
-import org.example.springchatapp.entities.Status;
-import org.example.springchatapp.mappers.UserMapper;
-import org.example.springchatapp.repository.UserRepository;
-import org.example.springchatapp.entities.UserEntity;
+import com.example.springchatapp.dtos.UserDto;
+import com.example.springchatapp.entities.Status;
+import com.example.springchatapp.mappers.UserMapper;
+import com.example.springchatapp.repository.UserRepository;
+import com.example.springchatapp.entities.UserEntity;
 import org.springframework.stereotype.Service;
 
 import java.util.List;
-import java.util.stream.Collectors;
 
 @Service
 @RequiredArgsConstructor

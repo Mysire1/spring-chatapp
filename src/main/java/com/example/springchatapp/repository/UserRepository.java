@@ -1,7 +1,7 @@
-package org.example.springchatapp.repository;
+package com.example.springchatapp.repository;
 
-import org.example.springchatapp.entities.Status;
-import org.example.springchatapp.entities.UserEntity;
+import com.example.springchatapp.entities.Status;
+import com.example.springchatapp.entities.UserEntity;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 

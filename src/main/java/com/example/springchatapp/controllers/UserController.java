@@ -1,9 +1,9 @@
-package org.example.springchatapp.controllers;
+package com.example.springchatapp.controllers;
 
 import lombok.RequiredArgsConstructor;
-import org.example.springchatapp.dtos.UserDto;
-import org.example.springchatapp.entities.UserEntity;
-import org.example.springchatapp.services.UserService;
+import com.example.springchatapp.dtos.UserDto;
+import com.example.springchatapp.entities.UserEntity;
+import com.example.springchatapp.services.UserService;
 import org.springframework.http.ResponseEntity;
 import org.springframework.messaging.handler.annotation.MessageMapping;
 import org.springframework.messaging.handler.annotation.Payload;

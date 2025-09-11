@@ -1,10 +1,10 @@
-package org.example.springchatapp.dtos;
+package com.example.springchatapp.dtos;
 
 import lombok.AllArgsConstructor;
 import lombok.Builder;
 import lombok.Getter;
 import lombok.Setter;
-import org.example.springchatapp.entities.Status;
+import com.example.springchatapp.entities.Status;
 
 @Getter
 @Setter

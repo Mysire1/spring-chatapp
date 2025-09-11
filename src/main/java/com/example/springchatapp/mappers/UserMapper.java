@@ -1,8 +1,8 @@
-package org.example.springchatapp.mappers;
+package com.example.springchatapp.mappers;
 
 import org.apache.catalina.User;
-import org.example.springchatapp.dtos.UserDto;
-import org.example.springchatapp.entities.UserEntity;
+import com.example.springchatapp.dtos.UserDto;
+import com.example.springchatapp.entities.UserEntity;
 import org.mapstruct.Mapper;
 import org.mapstruct.factory.Mappers;
 

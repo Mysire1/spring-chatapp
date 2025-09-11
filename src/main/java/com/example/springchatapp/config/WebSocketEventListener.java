@@ -1,14 +1,13 @@
-package org.example.springchatapp.config;
+package com.example.springchatapp.config;
 
+import com.example.springchatapp.entities.ChatMessageEntity;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
-import org.example.springchatapp.controllers.ChatMessage;
-import org.example.springchatapp.controllers.MessageType;
+import com.example.springchatapp.controllers.MessageType;
 import org.springframework.context.event.EventListener;
 import org.springframework.messaging.simp.SimpMessageSendingOperations;
 import org.springframework.messaging.simp.stomp.StompHeaderAccessor;
 import org.springframework.stereotype.Component;
-import org.springframework.web.socket.WebSocketSession;
 import org.springframework.web.socket.messaging.SessionDisconnectEvent;
 
 @Component
@@ -24,7 +23,7 @@ public class WebSocketEventListener {
         String username = (String) accessor.getSessionAttributes().get("username");
         if (username != null) {
             log.info("Disconnected: " + username);
-            var ChatMessage = org.example.springchatapp.controllers.ChatMessage.builder()
+            var ChatMessage = ChatMessageEntity.builder()
                     .messageType(MessageType.LEAVE)
                     .sender(username)
                     .build();
